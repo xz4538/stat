@@ -1,0 +1,86 @@
+{
+  "name": "HentaiPark 自建源",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "javday",
+      "name": "JAVDAY",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "jav",
+      "file": "sources/javday.js",
+      "description": "日本AV与国产AV，支持分类、搜索与 HLS 播放"
+    },
+    {
+      "key": "javrate",
+      "name": "Javrate 鉴黄师",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "jav",
+      "file": "sources/javrate.js",
+      "description": "日本AV与国产AV，支持分类、搜索与站内网页播放"
+    },
+    {
+      "key": "madoushe",
+      "name": "麻豆社",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sources/madoushe.js",
+      "description": "华语成人影片，支持首页推荐、搜索与 HLS 播放"
+    },
+    {
+      "key": "madou_video",
+      "name": "麻豆视频",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sources/madou_video.js",
+      "description": "麻豆传媒原创视频，支持首页推荐、搜索与 HLS 播放"
+    },
+    {
+      "key": "coser_tv",
+      "name": "Coser.tv",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sources/coser_tv.js",
+      "description": "Coser 写真与视频，支持榜单、搜索与 embed 网页播放"
+    },
+    {
+      "key": "hentai_cosplay",
+      "name": "Hentai Cosplay",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sources/hentai_cosplay.js",
+      "description": "Cosplay 视频，支持最新、排行与 HLS 播放"
+    },
+    {
+      "key": "xchina",
+      "name": "小黄书 xChina",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sources/xchina.js",
+      "description": "华语成人影片，支持最新、日本AV分类与播放"
+    },
+    {
+      "key": "getav",
+      "name": "GetAV",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "jav",
+      "file": "sources/getav.js",
+      "description": "日本AV影片，支持热门、最新、分类、搜索与多清晰度 HLS 播放"
+    }
+  ]
+}
